@@ -1,0 +1,20 @@
+{
+  "name": "pindakaas",
+  "package": "pindakaas",
+  "version": "1.0.0",
+  "title": "مكتبة pindakaas للغة APL",
+  "description": "مكتبة pindakaas للغة APL. كلمات عربية للغة APL تلف حزمة pindakaas.",
+  "entry": "pindakaas_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pindakaas"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pindakaas"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pindakaas"
+}
